@@ -2,6 +2,10 @@
 
 See also the [releases](https://github.com/eduardoabreu81/sd-character-finder/releases).
 
+## v0.8.2 - Runs On reForge
+
+- **Runs on [reForge](https://github.com/Panchovix/stable-diffusion-webui-reForge)** - the Results, Recent and Favorites lists keep their 600-pixel height on reForge (Gradio 6), which ignored the old setting and let them grow with every row; A1111, Forge and Forge Neo are unchanged
+
 ## v0.8.1 - Status and List Fixes
 
 - **Status stays clear after a search** - it showed the wildcard name of the first result (e.g. *frieren*); that name now fills **Wildcard name (.txt)** under Advanced, as when you pick a character
